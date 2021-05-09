@@ -3,6 +3,7 @@
 This page shows all commands and their detailed description
 
 Note for argument usability
+
 `[]`: Mandetory
 `()`: Optional
 
@@ -33,8 +34,9 @@ Note for argument usability
 
 * #### `/cosmin view`
     * **Description:**
-    Opens specified player's cosmetic gui
-    the player should be online
+        Opens specified player's cosmetic gui
+
+        the player should be online
     * **Args:**
         * `[player_name]`: the name of player whose gui has to be opened
     * **Permission:** 
@@ -44,8 +46,9 @@ Note for argument usability
 
 * #### `/cosmin clear`
     * **Description:**
-    Clears player data of specified player from player-data.json and MySQL(if connected)
-    the player should be online
+        Clears player data of specified player from player-data.json and MySQL(if connected)
+
+        the player should be online
     * **Args:**
         * `[player_name]`: the name of player whose data will be clear
     * **Permission:** 
@@ -55,6 +58,21 @@ Note for argument usability
 
 * #### `/cosmin equip`
     * **Description:**
+        Equips the given item at specified slot and specified player
+        
+        the player should be online
+    * **Args:**
+        * `[slot_type]`: the fake armor slot where the item goes
+        * `[item_name]`: internal name of item,the item should be a cosmin item
+        * `[player_name]`: player name whose equipment will be altered
+        * `(forceequip) true/false`: weather or not to set the item as forced item,if set to true player will not able to remove/clear this item until /dequip is called or player has cosmin.forceequip.remove permission
+    * **Permission:** 
+    cosmin.command.equip
+    * **Example:**
+    `/cosmin equip HEAD Red-Helmet sachingorkar true true`
+
+* #### `/cosmin dequip`
+    * **Description:**
     Equips the given item at specified slot and specified player     
     the player should be online
     * **Args:**
@@ -62,6 +80,10 @@ Note for argument usability
         * `[item_name]`: internal name of item,the item should be a cosmin item
         * `[player_name]`: player name whose equipment will be altered
         * `(forceequip) true/false`: weather or not to set the item as forced item,if set to true player will not able to remove/clear this item until /dequip is called or player has cosmin.forceequip.remove permission
+    * **Permission:** 
+    cosmin.command.equip
+    * **Example:**
+    `/cosmin equip HEAD Red-Helmet sachingorkar true true`     
 
     
 
