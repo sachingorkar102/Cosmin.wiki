@@ -4,13 +4,13 @@ This page shows all commands and their detailed description
 
 ### Overview
 
-* [`/cosmetics`](./Cosmmands#/cosmetics)
-* [`/cosmin reload`](./Commands#/cosmin-reload)
-* [`/cosmin view [player_name]`](./Commands#/cosmin-view)
-* [`/cosmin clear [player_name]`](./Commands#/cosmin-clear)
-* [`/cosmin equip [slot_type] [item_name] [player_name] (forceequip) (replace)`](./Commands#/cosmin-equip)
-* [`/cosmin dequip [slot_type] [player_name]`](./Commands#/cosmin-dequip)
-* [`/cosmin help`](./Commands#/cosmin-help)
+* [`/cosmetics`](./Cosmmands#cosmetics)
+* [`/cosmin reload`](./Commands#cosmin-reload)
+* [`/cosmin view [player_name]`](./Commands#cosmin-view)
+* [`/cosmin clear [player_name]`](./Commands#cosmin-clear)
+* [`/cosmin equip [slot_type] [item_name] [player_name] (forceequip) (replace)`](./Commands#cosmin-equip)
+* [`/cosmin dequip [slot_type] [player_name]`](./Commands#cosmin-dequip)
+* [`/cosmin help`](./Commands#cosmin-help)
 
 ---
 
