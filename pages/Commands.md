@@ -58,9 +58,8 @@ Note for argument usability
 
 * #### `/cosmin equip`
     * **Description:**
-        Equips the given item at specified slot and specified player
-        
-        the player should be online
+            Equips the given item at specified slot and specified player
+            the player should be online
     * **Args:**
         * `[slot_type]`: the fake armor slot where the item goes
         * `[item_name]`: internal name of item,the item should be a cosmin item
