@@ -63,3 +63,5 @@ Note for argument usability
     `[player_name]`: player name whose equipment will be altered
     `(forceequip) true/false`: weather or not to set the item as forced item,if set to true player will not able to remove/clear this item until /dequip is called or player has cosmin.forceequip.remove permission
 
+    
+
