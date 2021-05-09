@@ -36,7 +36,7 @@ Note for argument usability
     Opens specified player's cosmetic gui
     the player should be online
     * **Args:**
-    `[player_name]`: the name of player whose gui has to be opened
+        * `[player_name]`: the name of player whose gui has to be opened
     * **Permission:** 
     cosmin.command.view
     * **Example:**
@@ -47,7 +47,7 @@ Note for argument usability
     Clears player data of specified player from player-data.json and MySQL(if connected)
     the player should be online
     * **Args:**
-    `[player_name]`: the name of player whose data will be clear
+        * `[player_name]`: the name of player whose data will be clear
     * **Permission:** 
     cosmin.command.clear
     * **Example:**
@@ -58,10 +58,10 @@ Note for argument usability
     Equips the given item at specified slot and specified player     
     the player should be online
     * **Args:**
-    `[slot_type]`: the fake armor slot where the item goes
-    `[item_name]`: internal name of item,the item should be a cosmin item
-    `[player_name]`: player name whose equipment will be altered
-    `(forceequip) true/false`: weather or not to set the item as forced item,if set to true player will not able to remove/clear this item until /dequip is called or player has cosmin.forceequip.remove permission
+        * `[slot_type]`: the fake armor slot where the item goes
+        * `[item_name]`: internal name of item,the item should be a cosmin item
+        * `[player_name]`: player name whose equipment will be altered
+        * `(forceequip) true/false`: weather or not to set the item as forced item,if set to true player will not able to remove/clear this item until /dequip is called or player has cosmin.forceequip.remove permission
 
     
 
