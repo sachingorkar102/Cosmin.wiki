@@ -2,9 +2,13 @@
 
 This page shows all commands and their detailed description
 
+Note for argument usability
+`[]`: Mandetory
+`()`: Optional
+
 ### Overview
 
-* [`/cosmetics`](./Cosmmands#cosmetics)
+* [`/cosmetics`](./Commands#cosmetics)
 * [`/cosmin reload`](./Commands#cosmin-reload)
 * [`/cosmin view [player_name]`](./Commands#cosmin-view)
 * [`/cosmin clear [player_name]`](./Commands#cosmin-clear)
@@ -47,6 +51,15 @@ This page shows all commands and their detailed description
     * **Permission:** 
     cosmin.command.clear
     * **Example:**
-    `/cosmin clear sachingorkar`    
+    `/cosmin clear sachingorkar`   
 
+* #### `/cosmin equip`
+    * **Description:**
+    Equips the given item at specified slot and specified player     
+    the player should be online
+    * **Args:**
+    `[slot_type]`: the fake armor slot where the item goes
+    `[item_name]`: internal name of item,the item should be a cosmin item
+    `[player_name]`: player name whose equipment will be altered
+    `(forceequip) true/false`: weather or not to set the item as forced item,if set to true player will not able to remove/clear this item until /dequip is called or player has cosmin.forceequip.remove permission
 
