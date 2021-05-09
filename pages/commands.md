@@ -1,8 +1,10 @@
 ## Commands
 
-/cosmetics
-used to open the main cosmetic inventory
-the aliases of this command are configurable in config.yml
+This page shows all commands and their detailed description
 
-/cosmin reload
-reloads [all](./home) 
+### Overview
+
+* `/cosmin reload`
+* [`/cosmin view [player_name]`](./commands#Overview)
+* `/cosmin clear [player_name]`
+
