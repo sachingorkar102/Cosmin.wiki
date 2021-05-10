@@ -1,4 +1,4 @@
-## Commands
+# Commands
 
 This page shows all commands and their detailed description
 
@@ -59,7 +59,7 @@ Note for argument usability
         * `[slot_type]`: the fake armor slot where the item goes
         * `[item_name]`: internal name of item,the item should be a cosmin item
         * `[player_name]`: player name whose equipment will be altered
-        * `(forceequip) true/false`: weather or not to set the item as forced item,if set to true player will not able to remove/clear this item until /dequip is called or player has cosmin.forceequip.remove permission
+        * `(forceequip) true/false`: weather or not to set the item as forced item,if set to true player will not able to remove/clear this item until /dequip is called or player has [cosmin.forceequip.remove](./Commands#cosminforceequipremove) permission
     * **Permission:** 
     cosmin.command.equip
     * **Example:**
@@ -95,7 +95,7 @@ Note for argument usability
 
 * #### `cosmin.forceequip.remove`
    * **Description:**
-    player with this permission can remove/clear forced items equiped via [`/cosmin equip`](./Commands#cosmin-dequip)
+    player with this permission can remove/clear forced items equiped via [`/cosmin equip`](./Commands#cosmin-equip)
 
     
 
