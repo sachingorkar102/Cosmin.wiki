@@ -8,7 +8,7 @@ How it works
 
 Quick Start Guide
 [Commands](./Commands.md)
-Creating Cosmin Item
+[Creating Cosmin Item](./Creating-Cosmin-Item)
 Creating Cosmin Set
 Editing Default Buttons
 
