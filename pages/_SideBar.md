@@ -1,12 +1,21 @@
-#### About
+#### ABOUT
 
 Home
+What is Cosmin
+How it works
 
-##### Guide
+##### GUIDE
 
+Quick Start Guide
 [Commands](./Commands.md)
+Creating Cosmin Item
+Creating Cosmin Set
+Editing Default Buttons
 
 
-#### Configuration
+#### CONGIGURATION
 
 [Config.yml](./Config-yml)
+items folder
+misc-items.yml
+player-data.json
