@@ -1,4 +1,5 @@
 This page will explain every detail about default config.yml provided by cosmin
+this file is found under /plugins/Cosmin/config.yml
 
 ### Messages
 
@@ -41,6 +42,7 @@ inventory-titles:
 
 this section of config lets you handle the MySQL database
 database will ONLY sync player's cosmin inventory and not the items you create in items folder
+if database is enabled 
 
 ```yaml
 database:
