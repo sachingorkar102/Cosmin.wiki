@@ -1,6 +1,4 @@
-# Config.yml
-
-This page will explain evry detail about default config.yml provided by cosmin
+This page will explain every detail about default config.yml provided by cosmin
 
 ### Messages
 
