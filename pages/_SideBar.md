@@ -6,9 +6,8 @@ How it works
 
 ##### GUIDE
 
-Quick Start Guide
-[Commands](./Commands.md)
-[Creating Cosmin Item](./Creating-Cosmin-Item)
+[Commands](./Commands.md) 
+[Creating Cosmin Item](./Creating-Cosmin-Item) 
 Creating Cosmin Set
 Editing Default Buttons
 
