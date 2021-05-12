@@ -65,6 +65,7 @@ internal_itemname:
 * **options**:
     * this is a special section which comes with various sub-options, some are only valid for specific material types
     * all available options are given below
+    * 
     * `enchanted`:
       * if set to true the item will have an enchanted item type glint
     * `color`:
@@ -74,4 +75,4 @@ internal_itemname:
       * valid only for PLAYER_HEAD item
       * sets the texture of player head
       * takes a base64 value which can be found in `value` section of [minecraft-heads.com](https://minecraft-heads.com/custom-heads/decoration/43744-aquarium) site
-      ![Value](value-ss.png)
+      ![Value](./value-ss.png)
