@@ -1,6 +1,6 @@
 #### ABOUT
 
-[Home](./home)<br>
+[Home](./Home)<br>
 <!-- What is Cosmin<br> -->
 <!-- How it works -->
 
