@@ -61,11 +61,39 @@ internal_itemname:
 * permission:
     * if permission string is used, player requires the specified permission to view the item in respective wardrobe slot
     <br>Example: `permission: perm.vip`
-
+* flags:
+  * list of item flags the given item item will have
+  * valid flags can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html)
+  * `ALL` can be used to apply all itemflags at once<br>
+  Example:
+  ```yaml
+  flags: 
+  - HIDE_ENCHANTS
+  ```
+* firework:
+  * only valid for FIREWORK_STAR item
+  * list of [Colors](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html) to be applied to star
+  <br>Example:
+  ```yaml
+  firework:
+    color:
+    - RED
+    - BLUE
+    - YELLOW
+  ```
+* enchantments:
+  * list of enchantments with level to be applied for given item
+  * valid enchantment names can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html)
+  <br>Example:
+  ```yaml
+  enchantments:
+    DIG_SPEED: 1
+    MENDING: 1
+  ```
 * **options**:
     * this is a special section which comes with various sub-options, some are only valid for specific material types
     * all available options are given below
-    * 
+    <br></br>
     * `enchanted`:
       * if set to true the item will have an enchanted item type glint
     * `color`:
@@ -76,4 +104,14 @@ internal_itemname:
       * sets the texture of player head
       * takes a base64 value which can be found in `value` section of [minecraft-heads.com](https://minecraft-heads.com/custom-heads/decoration/43744-aquarium) site
       ![Value](https://cdn.discordapp.com/attachments/756500053161672809/841905168504717362/Screenshot_from_2021-05-12_10-34-42.png)
-      ![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+    * `patterns`:
+      * only valid for SHIELD and BANNER items
+      * takes [PatternType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/banner/PatternType.html) and [DyeColor](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html) as key value pair to apply the pattern
+      <br>Example:
+      the pattern given bellow will create the banner pattern with white as base color and red mojang logo
+      ```yaml
+      options:
+        patterns:
+          BASE: WHITE
+          MOJANG: RED
+      ```
