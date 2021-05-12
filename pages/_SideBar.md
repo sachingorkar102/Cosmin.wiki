@@ -4,16 +4,14 @@ Home<br>
 What is Cosmin<br>
 How it works
 
-##### GUIDE
+#### GUIDE
 
 [Commands](./Commands.md)<br>
 [Creating Cosmin Item](./Creating-Cosmin-Item)<br>
-Creating Cosmin Set<br>
-Editing Default Buttons
+[Creating Cosmin Set](./Creating-Cosmetic-Set)<br>
 
 #### CONGIGURATION
 
 
 [Config.yml](./Config-yml)<br>
-items folder<br>
-misc-items.yml<br>
+[misc-items.yml](./Misc-Items-yml)<br>
