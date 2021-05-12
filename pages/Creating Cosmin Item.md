@@ -75,4 +75,4 @@ internal_itemname:
       * valid only for PLAYER_HEAD item
       * sets the texture of player head
       * takes a base64 value which can be found in `value` section of [minecraft-heads.com](https://minecraft-heads.com/custom-heads/decoration/43744-aquarium) site
-      ![Value](./value-ss.png)
+      ![Value](https://cdn.discordapp.com/attachments/756500053161672809/841905168504717362/Screenshot_from_2021-05-12_10-34-42.png)

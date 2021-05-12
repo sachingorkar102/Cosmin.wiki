@@ -11,7 +11,6 @@ How it works
 Creating Cosmin Set<br>
 Editing Default Buttons
 
-
 #### CONGIGURATION
 
 
