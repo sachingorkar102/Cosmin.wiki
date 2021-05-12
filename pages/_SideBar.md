@@ -6,7 +6,7 @@ How it works
 
 #### GUIDE
 
-[Commands](./Commands.md)<br>
+[Commands](./Commands)<br>
 [Creating Cosmin Item](./Creating-Cosmin-Item)<br>
 [Creating Cosmin Set](./Creating-Cosmetic-Set)<br>
 
