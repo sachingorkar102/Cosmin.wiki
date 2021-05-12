@@ -70,12 +70,12 @@ allow-external-armor:
 
 ### Inventory Hotkeys
 
-this section allows you to assign clicktypes to change certain things in Cosmetic Inventory
-toggle-display = on clicked it will toggle the display of armor present in respective fake equipment slot
-open-wardrobe = on clicked it will open the wardrobe inventory page for respective fake equipment slot
-clear-wardrobe-item = on clicked it will remove the item in respective slot only if its wardrobe item
-open-cosmetic-set-gui = on clicked(item present in slot 0) it will open cosmetic set gui
-clear-cosmetic-set = on clicked it will clear the entire fake armor set player is wearing 
+this section allows you to assign clicktypes to change certain things in Cosmetic Inventory<br>
+`toggle-display` = on clicked it will toggle the display of armor present in respective fake equipment slot<br>
+`open-wardrobe` = on clicked it will open the wardrobe inventory page for respective fake equipment slot<br>
+`clear-wardrobe-item` = on clicked it will remove the item in respective slot only if its wardrobe item<br>
+`open-cosmetic-set-gui` = on clicked(item present in slot 0) it will open cosmetic set gui<br>
+`clear-cosmetic-set` = on clicked it will clear the entire fake armor set player is wearing 
 
 ```yaml
 hot-keys:
