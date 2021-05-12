@@ -11,6 +11,8 @@ internal_itemname:
     id:
     type:
     hide:
+    amount:
+    damage:
     display:
     lore:
     permission:
@@ -29,7 +31,7 @@ internal_itemname:
 * id:
   * this is the id or Material type  for item
   * the string should all be in capital letters
-  * All valid item id can be found on [Spigot javadocs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+  * All valid item id can be found on [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
     Example:
     `id: DIAMOND_HELMET`
 
@@ -47,7 +49,10 @@ internal_itemname:
   * supports color codes
     <br>Example:
     `display: "&cFancy Helmet"`
-
+* damage:
+  * how much damage the item has taken 
+* amount:
+  * count of item
 * lore:
   * this is a list of strings which determines lore of given item
   * supports color codes
@@ -94,6 +99,8 @@ internal_itemname:
     * this is a special section which comes with various sub-options, some are only valid for specific material types
     * all available options are given below
     <br></br>
+    * `model`:
+      * CustomModelData data value for given item  
     * `enchanted`:
       * if set to true the item will have an enchanted item type glint
     * `color`:
@@ -115,3 +122,4 @@ internal_itemname:
           BASE: WHITE
           MOJANG: RED
       ```
+    

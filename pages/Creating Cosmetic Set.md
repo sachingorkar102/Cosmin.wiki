@@ -1,0 +1,22 @@
+As of you know how to create a single cosmetic item from [Creating Cosmin item](./Creating%20Cosmin%20Item.md), lets move on creating a entire set which appears when we right click the cosmetic sets button in Cosmin GUI<br>
+<IMG SRC="https://imgur.com/7v4jROh.gif">
+All options for a cosmetic set are
+```yaml
+First-set:
+  type: SET
+  icon:
+  permission:
+  items:
+    HEAD:
+    CHEST:
+    LEGS:
+    FEET:
+    OFFHAND:
+```
+
+* type:
+  * to identify the section as set, `SET` is used as type
+* icon:
+  * icon item that represents the entire set in paged gui, when player clicks this item, it equips entire set to player
+* permission:
+  * same as cosmin item, if this string is, only the player with given permission can see the set from list
