@@ -1,0 +1,155 @@
+# Cherry set
+
+Cherry-set:
+  type: SET
+  icon: Cherry-helmet
+  items:
+    HEAD: Cherry-helmet
+    CHEST: Cherry-chestplate
+    LEGS: Cherry-leggings
+    FEET: Cherry-boots
+    OFFHAND: Crimson-Shield
+
+Cherry-helmet:
+  id: NETHERITE_HELMET
+  hide: true
+  flags:
+    - ALL
+  display: "&cCherry Helmet"
+  options:
+    model: 1
+
+Cherry-chestplate:
+  id: NETHERITE_CHESTPLATE
+  hide: true
+  flags:
+    - ALL
+  display: "&cCherry Chestplate"
+  options:
+    model: 1
+    
+Cherry-leggings:
+  id: NETHERITE_LEGGINGS
+  hide: true
+  flags:
+    - ALL
+  display: "&cCherry Leggings"
+  options:
+    model: 1
+
+Cherry-boots:
+  id: NETHERITE_BOOTS
+  hide: true
+  flags:
+    - ALL
+  display: "&cCherry Boots"
+  options:
+    model: 1
+    
+Crimson-Shield:
+  id: SHIELD
+  hide: true
+  display: "&cCrimson Shield"
+  options:
+    model: 10
+    
+# radioactive-set
+
+Radioactive-set:
+  type: SET
+  icon: RA-helmet
+  items:
+    HEAD: RA-helmet
+    CHEST: RA-chestplate
+    LEGS: RA-leggings
+    FEET: RA-boots
+    OFFHAND: Fger-Shield
+
+RA-helmet:
+  id: NETHERITE_HELMET
+  hide: true
+  flags:
+    - ALL
+  display: "&aRadioactive Helmet"
+  options.model: 5
+
+RA-chestplate:
+  id: NETHERITE_CHESTPLATE
+  hide: true
+  flags:
+    - ALL
+  display: "&aRadioactive Chestplate"
+  options.model: 5
+  
+RA-leggings:
+  id: NETHERITE_LEGGINGS
+  hide: true
+  flags:
+    - ALL
+  display: "&aRadioactive Leggings"
+  options.model: 5
+
+RA-boots:
+  id: NETHERITE_BOOTS
+  hide: true
+  flags:
+    - ALL
+  display: "&aRadioactive Boots"
+  options.model: 5
+
+Fger-Shield:
+  id: SHIELD
+  hide: true
+  display: "F grey Shield"
+  options.model: 14
+  
+  
+# Snow captain set
+
+Snow-Captain-set:
+  type: SET
+  icon: SC-helmet
+  items:
+    HEAD: SC-helmet
+    CHEST: SC-chestplate
+    LEGS: SC-leggings
+    FEET: SC-boots
+    OFFHAND: Ice-Shield
+
+SC-helmet:
+  id: NETHERITE_HELMET
+  hide: true
+  flags:
+    - ALL
+  display: "&7Snow Captain Helmet"
+  options.model: 7
+
+SC-chestplate:
+  id: NETHERITE_CHESTPLATE
+  hide: true
+  flags:
+    - ALL
+  display: "&7Snow Captain Chestplate"
+  options.model: 7
+  
+SC-leggings:
+  id: NETHERITE_LEGGINGS
+  hide: true
+  flags:
+    - ALL
+  display: "&7Snow Captain Leggings"
+  options.model: 7
+  
+SC-boots:
+  id: NETHERITE_BOOTS
+  hide: true
+  flags:
+    - ALL
+  display: "&7Snow Captain Boots"
+  options.model: 7
+
+Ice-Shield:
+  id: SHIELD
+  hide: true
+  display: "&7Snow Captain Boots"
+  options.model: 3  

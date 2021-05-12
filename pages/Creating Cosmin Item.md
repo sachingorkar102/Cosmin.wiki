@@ -123,3 +123,24 @@ internal_itemname:
           MOJANG: RED
       ```
     
+
+### Examples
+
+```yaml
+Cherry-helmet:
+  id: NETHERITE_HELMET
+  hide: true
+  flags:
+    - ALL
+  display: "&cCherry Helmet"
+  options:
+    model: 1
+
+Crimson-Shield:
+  id: SHIELD
+  hide: true
+  display: "&cCrimson Shield"
+  options:
+    patterns:
+      BRICKS: RED
+```
