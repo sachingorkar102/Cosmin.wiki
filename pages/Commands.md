@@ -16,6 +16,8 @@ Note for argument usability
 * [`/cosmin equip [slot_type] [item_name] [player_name] (forceequip) (replace)`](./Commands#cosmin-equip)
 * [`/cosmin dequip [slot_type] [player_name]`](./Commands#cosmin-dequip)
 * [`/cosmin help`](./Commands#cosmin-help)
+* [`/cosmin buy [player_name] [item_name] (take-money)`](./Commands#cosmin-buy)
+* [`/cosmin take [player_name] [item_name]`](/Commands#cosmin-take)
 
 ---
 
@@ -81,6 +83,24 @@ Note for argument usability
     Displays list of all commands present in cosmin
     * **Permission:**
     cosmin.command.help
+* #### `/cosmin buy`
+    * **Description:**
+    Buys a item/set for the specified player
+    * **Args:**
+        * `[player_name]`: name of player
+        * `[item_name]`: name of item/set to be purchased
+        * `(take-money)`: true/false, weather or not to withdraw the cost of item from player's balance
+    * **Permission:**
+    cosmin.command.buy     
+* #### `/cosmin take`
+    * **Description:**
+    Takes a already purchased item from player
+    * **Args:**
+      * `[player_name]`: name of player
+      * `[item_name]`: name of item/set to be taken
+    * **Permission:**
+    cosmin.command.take 
+
 
 
 ### Non Command Permissions
