@@ -20,6 +20,8 @@ First-set:
   * to identify the section as set, `SET` is used as type
 * icon:
   * icon item that represents the entire set in paged gui, when player clicks this item, it equips entire set to player
+* cost:
+  * what should be the cost of item when in shop menu (this option requires vault and economy plugin like Essentials or CMI) 
 * permission:
   * same as cosmin item, if this string is, only the player with given permission can see the set from list
 * items:

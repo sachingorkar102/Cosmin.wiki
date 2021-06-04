@@ -43,7 +43,8 @@ internal_itemname:
 * hide:
   * this option is usefull for creating items for set only
   * if set to true the item will not be shown in wardrobe gui
-
+* cost:
+  * what should be the cost of item when in shop menu (this option requires vault and economy plugin like Essentials or CMI)
 * display:
   * this string determines the display name of item
   * supports color codes
