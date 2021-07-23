@@ -24,7 +24,7 @@ Note for argument usability
 * #### `/cosmetics`
     * **Description:**
     Opens cosmetic gui
-    Aliases for this command are configurable in [config.yml](./config.yml#Aliases)
+    Aliases for this command are configurable in [config.yml](./Config-yml#Aliases)
     * **Permission:** 
     cosmin.command.cosmetics
 
@@ -116,6 +116,10 @@ Note for argument usability
 * #### `cosmin.forceequip.remove`
    * **Description:**
     player with this permission can remove/clear forced items equiped via [`/cosmin equip`](./Commands#cosmin-equip)
+
+* #### `cosmin.deathdrops.bypass`
+  * **Description:**
+    player with this permission will not drop there items present in cosmetic slots     
 
     
 
