@@ -68,6 +68,32 @@ allow-external-armor:
   OFFHAND: true
 ```
 
+### Allow empty slots
+
+weather or not to allow use of empty slot(AIR) to hide the armor completely
+
+```yaml
+allow-empty-slots:
+  HEAD: true
+  CHEST: true
+  LEGS: true
+  FEET: true
+  OFFHAND: true
+```
+
+### Wardrobe Enabled
+
+weather or not wardrobe is enabled for the specified slot
+
+```yaml
+wardrobe-enabled:
+  HEAD: true
+  CHEST: true
+  LEGS: true
+  FEET: true
+  OFFHAND: true 
+```
+
 ### Inventory Hotkeys
 
 this section allows you to assign clicktypes to change certain things in Cosmetic Inventory<br>
@@ -93,4 +119,21 @@ this can be configured per player with the help of [cosmin.cosmeticset](./Comman
 
 ```yaml
 enable-cosmetic-set: true
+```
+
+### Black list materials
+
+list of materials which will not work when placed in cosmetic slots
+
+```yaml
+blacklist-materials:
+  - TRIDENT
+```
+
+### Drop items on death
+
+if set to true players will drop there items present in cosmetic slots on death, this does not include cosmin items
+
+```yaml
+drop-items-on-death: true
 ```
