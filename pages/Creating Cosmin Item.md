@@ -11,6 +11,8 @@ internal_itemname:
     id:
     type:
     hide:
+    cost:
+    points:
     amount:
     damage:
     display:
@@ -43,6 +45,9 @@ internal_itemname:
 * hide:
   * this option is usefull for creating items for set only
   * if set to true the item will not be shown in wardrobe gui
+* points:
+  * Requires [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) plugin
+  * the amount of points required to buy the item or set, can be used with `cost` option
 * cost:
   * what should be the cost of item when in shop menu (this option requires vault and economy plugin like Essentials or CMI)
 * display:
