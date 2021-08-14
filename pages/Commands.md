@@ -105,6 +105,10 @@ Note for argument usability
 
 ### Non Command Permissions
 
+* #### `cosmin.hidearmor`
+  * **Description:**
+    player with this permission can hide there orignal armor completely with air to take all slots into account use cosmin.hidearmor.*, for individual slots use cosmin.hidearmor[slotname] eg. cosmin.hidearmorhead,cosmin.hidearmorchest...
+
 * #### `cosmin.realarmor`
    * **Description:**
     player with this permission can see other players original armor
