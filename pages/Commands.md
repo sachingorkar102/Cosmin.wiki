@@ -105,6 +105,11 @@ Note for argument usability
 
 ### Non Command Permissions
 
+* #### `cosmin.equip.nonmodelitems`
+  * **Description:**
+    * players WITHOUT this permission can only fake equip armor if it has custom_model_data nbt on it
+    * players WITH this permission can equip any armor of any kind which dosn't require custom_model_data nbt on it 
+
 * #### `cosmin.hidearmor`
   * **Description:**
     player with this permission can hide there orignal armor completely with air to take all slots into account use cosmin.hidearmor.*, for individual slots use cosmin.hidearmor[slotname] eg. cosmin.hidearmorhead,cosmin.hidearmorchest...
