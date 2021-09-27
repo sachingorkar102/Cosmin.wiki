@@ -18,6 +18,8 @@ Note for argument usability
 * [`/cosmin help`](./Commands#cosmin-help)
 * [`/cosmin buy [player_name] [item_name] (take-money)`](./Commands#cosmin-buy)
 * [`/cosmin take [player_name] [item_name]`](/Commands#cosmin-take)
+* [`/cosmin generate [pack-name]`](/Commands#cosmin-generate)
+* [`/cosmin openwardrobe [slot] [player-name]`](/Commands#cosmin-openwardrobe)
 
 ---
 
@@ -100,6 +102,22 @@ Note for argument usability
       * `[item_name]`: name of item/set to be taken
     * **Permission:**
     cosmin.command.take 
+* #### `/cosmin generate`
+    * **Description:**
+    generates a resource pack according to files present in plugins/Cosmin/textures folder and items created in plugins/Cosmin/items folder
+    check out the [Tutorial](https://www.youtube.com/watch?v=S9g7Xxhcjlo&feature=youtu.be) for more info   
+    * **Args:**
+      * `[pack-name]`: name of resource pack  
+    * **Permission:**
+    cosmin.command.generate
+* #### `/cosmin openwardrobe`
+    * **Description:**
+    opens wardrobe gui directly for specified player      
+    * **Args:**
+      * `[slot]`: name of slot to open the wardrobe for
+      * `[player-name]`: name of the player
+    * **Permission:**
+    cosmin.command.openwardrobe  
 
 
 
