@@ -8,6 +8,7 @@ First-set:
   type: SET
   icon:
   permission:
+  allow-cross-match:
   items:
     HEAD:
     CHEST:
@@ -19,13 +20,15 @@ First-set:
 * type:
   * to identify the section as set, `SET` is used as type
 * icon:
-  * icon item that represents the entire set in paged gui, when player clicks this item, it equips entire set to player
+  * icon item that represents the entire set in paged gui, when player clicks this item, it equips entire set to player.
 * cost:
-  * what should be the cost of item when in shop menu (this option requires vault and economy plugin like Essentials or CMI) 
+  * what should be the cost of item when in shop menu (this option requires vault and economy plugin like Essentials or CMI).
 * permission:
-  * same as cosmin item, if this string is, only the player with given permission can see the set from list
+  * same as cosmin item, if this string is, only the player with given permission can see the set from list.
+* allow-cross-match:
+  * if set to false, player will not able to clear the set items individually. 
 * items:
-  * list of items with respective slots that will make up the entire set
+  * list of items with respective slots that will make up the entire set.
 
 Example set:
 ```yaml
