@@ -18,7 +18,7 @@ Note for argument usability
 * [`/cosmin help`](./Commands#cosmin-help)
 * [`/cosmin buy [player_name] [item_name] (take-money)`](./Commands#cosmin-buy)
 * [`/cosmin take [player_name] [item_name]`](/Commands#cosmin-take)
-* [`/cosmin generate [pack-name]`](/Commands#cosmin-generate)
+* [`/cosmin generate [pack-name] (should-zip)`](/Commands#cosmin-generate)
 * [`/cosmin openwardrobe [slot] [player-name]`](/Commands#cosmin-openwardrobe)
 
 ---
@@ -108,17 +108,25 @@ Note for argument usability
     check out the [Tutorial](https://www.youtube.com/watch?v=S9g7Xxhcjlo&feature=youtu.be) for more info   
     * **Args:**
       * `[pack-name]`: name of resource pack  
+      * `(should-zip)`: true/false, weather or not to zip the resource pack (default to false)
     * **Permission:**
     cosmin.command.generate
 * #### `/cosmin openwardrobe`
     * **Description:**
     opens wardrobe gui directly for specified player      
     * **Args:**
-      * `[slot]`: name of slot to open the wardrobe for
+      * `[slot]`: name of slot to open the wardrobe for, valid options [head,chest,legs,feet,offhand,set]
       * `[player-name]`: name of the player
     * **Permission:**
     cosmin.command.openwardrobe  
-
+* #### `/cosmin openstore`
+    * **Description:**
+    opens store gui directly for specified player      
+    * **Args:**
+      * `[slot]`: name of slot to open the store for, valid options [head,chest,legs,feet,offhand,set]
+      * `[player-name]`: name of the player
+    * **Permission:**
+    cosmin.command.openstore
 
 
 ### Non Command Permissions
